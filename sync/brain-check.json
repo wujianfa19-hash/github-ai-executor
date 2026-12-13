@@ -1,7 +1,7 @@
 {
   "brainRepo": "wujianfa19-hash/yongjiu-danao",
-  "latestSha": "a3702ec926eb9688cd1b8ea699a62fef41de9947",
-  "latestCommitDate": "2026-12-11T07:17:35Z",
-  "messageSummary": "定时任务日报（结算日见文件名）",
-  "checkedAtUtc": "2026-12-12T06:35:31.046Z"
+  "latestSha": "e1052f6d0254f555e74d0ee5babc1112e0d7efdb",
+  "latestCommitDate": "2026-12-13T00:44:36Z",
+  "messageSummary": "docs(p5): 登记云电脑误选未报本机权限边界 [skip ci]",
+  "checkedAtUtc": "2026-12-13T05:15:26.328Z"
 }
