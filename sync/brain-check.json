@@ -1,7 +1,7 @@
 {
   "brainRepo": "wujianfa19-hash/yongjiu-danao",
-  "latestSha": "e1052f6d0254f555e74d0ee5babc1112e0d7efdb",
-  "latestCommitDate": "2026-12-13T00:44:36Z",
-  "messageSummary": "docs(p5): 登记云电脑误选未报本机权限边界 [skip ci]",
-  "checkedAtUtc": "2026-12-13T05:15:26.328Z"
+  "latestSha": "a08318c0782f7f8d14cc5540a3d1af735656f99f",
+  "latestCommitDate": "2026-12-13T13:35:14Z",
+  "messageSummary": "docs(pcs): add short alias recognition for new windows",
+  "checkedAtUtc": "2026-12-14T04:26:01.106Z"
 }
