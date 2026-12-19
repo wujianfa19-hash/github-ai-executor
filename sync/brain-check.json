@@ -1,7 +1,7 @@
 {
   "brainRepo": "wujianfa19-hash/yongjiu-danao",
-  "latestSha": "6c1c3b0bc0f8cf99cf1c3ca769d412402a49b4c6",
-  "latestCommitDate": "2026-12-18T17:41:17Z",
-  "messageSummary": "docs(pdd): 追加 2026-12-19 老板口述原话（双模型分工与帽子选品/AI作图核心逻辑）",
-  "checkedAtUtc": "2026-12-18T18:09:59.296Z"
+  "latestSha": "1746211ca9771166b22780a6fde3e9b040f65a69",
+  "latestCommitDate": "2026-12-19T01:46:30Z",
+  "messageSummary": "radar: 2026-12-19 口径校正（限速丢请求数、运维槽位个数）",
+  "checkedAtUtc": "2026-12-19T06:21:26.255Z"
 }
