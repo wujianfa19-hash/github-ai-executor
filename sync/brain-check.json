@@ -1,7 +1,7 @@
 {
   "brainRepo": "wujianfa19-hash/yongjiu-danao",
-  "latestSha": "16bd6d043862a2b908dab266a3f7af1ff8e1cc82",
-  "latestCommitDate": "2026-12-21T17:38:50Z",
-  "messageSummary": "chore(pdd): 交稿J-482 退货率拉新登记",
-  "checkedAtUtc": "2026-12-21T21:41:59.120Z"
+  "latestSha": "cf9000035e97eb0d0ab8c00ad73a1244610c0363",
+  "latestCommitDate": "2026-12-22T05:37:04Z",
+  "messageSummary": "拼多多退货率拆分拉新：参数表新增未发货退款率、近期退货率改回发货后口径（全店25.00%/19.13%）；SOP加12-22拆分口径并作废38.46%总率；首页/索引/交稿J-483",
+  "checkedAtUtc": "2026-12-22T07:36:08.804Z"
 }
