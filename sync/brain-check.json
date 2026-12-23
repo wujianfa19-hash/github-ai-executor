@@ -1,7 +1,7 @@
 {
   "brainRepo": "wujianfa19-hash/yongjiu-danao",
-  "latestSha": "0e33e00c7923533634064f3c2f53b94891c02bf8",
-  "latestCommitDate": "2026-12-23T04:41:09Z",
-  "messageSummary": "chore(pdd): 待改第8条边界修正 上架时间=首次出单日（只登记）",
-  "checkedAtUtc": "2026-12-23T07:18:59.926Z"
+  "latestSha": "c3b01f0a7322e36d6bfafb6902d0b25f16e262f1",
+  "latestCommitDate": "2026-12-23T18:36:03Z",
+  "messageSummary": "docs(pdd): 新品退货率V4最低样本门槛（已发货<10单不切自家）回执+交稿登记J-495",
+  "checkedAtUtc": "2026-12-23T19:37:32.596Z"
 }
