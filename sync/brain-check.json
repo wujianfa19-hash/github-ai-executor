@@ -1,7 +1,7 @@
 {
   "brainRepo": "wujianfa19-hash/yongjiu-danao",
-  "latestSha": "1279fe7c1f94e2d5c84ca416c869617fc01c5d23",
-  "latestCommitDate": "2026-12-25T07:38:00Z",
-  "messageSummary": "申诉话术V2.2：话术必须可直接复制提交，风险与补证只放注释",
-  "checkedAtUtc": "2026-12-25T07:43:08.802Z"
+  "latestSha": "615705a47f962858b31d263beb1b238cb5e4855c",
+  "latestCommitDate": "2026-12-25T16:55:20Z",
+  "messageSummary": "feat(pdd): 回填2026-12-25每日经营数据及首页/状态/索引",
+  "checkedAtUtc": "2026-12-25T19:20:55.906Z"
 }
